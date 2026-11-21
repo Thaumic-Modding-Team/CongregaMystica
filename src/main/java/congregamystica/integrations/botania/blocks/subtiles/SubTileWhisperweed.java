@@ -106,7 +106,8 @@ public class SubTileWhisperweed extends SubTileFunctional implements IAddition, 
                                 (double)this.supertile.getPos().getX() + offset.x,
                                 (double)this.supertile.getPos().getY() + offset.y,
                                 (double)this.supertile.getPos().getZ() + offset.z,
-                                10, 0.1, 0.1, 0.1, 0.03, Item.getIdFromItem(ItemsTC.brain));
+                                10, 0.1, 0.1, 0.1, 0.03,
+                                Item.getIdFromItem(stack.getItem()), stack.getItemDamage());
                         stack.shrink(1);
                         did = true;
                         break;
